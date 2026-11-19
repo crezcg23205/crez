@@ -343,8 +343,10 @@ ul, ol { list-style: none; }
 .brands-list > *:nth-child(3n) {
   border-right: none;
 }
-.brands-list > *:nth-last-child(-n+3) {
-  border-bottom: none;
+.brands-list > *.brand-item-full {
+  grid-column: 1 / -1;
+  border-right: none !important;
+  border-bottom: none !important;
 }
 .brands-list span:hover {
   color: var(--text);
@@ -621,6 +623,7 @@ ul, ol { list-style: none; }
   width: 100%;
   aspect-ratio: 16/9;
   background: #000;
+  margin-bottom: 24px;
 }
 
 .project-video-wrapper.vertical-video {

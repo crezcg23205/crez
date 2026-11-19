@@ -75,6 +75,26 @@
 
   // Full detailed playlist with specific grid layouts
   const projects = [
+    // --- ROW 1 (FEATURED NEW ADDITIONS) ---
+    { 
+      src: '16.mp4', 
+      title: 'Impervir Agency', 
+      subtitle: 'Expert Reels Motion',
+      summary: 'Dynamic social media reel with custom motion graphics, sound design, and viral pacing.',
+      deliverables: ['Motion', 'SFX', 'Hashtags'],
+      gridClass: 'col-span-6',
+      isVertical: true
+    },
+    { 
+      src: 'standart.mp4', 
+      title: 'Marketing agency', 
+      subtitle: 'Social Media Reel',
+      summary: 'An example of our standard package delivering high-quality results efficiently.',
+      deliverables: ['Social Video', 'Editing', 'Captioning'],
+      challenge: 'Producing a high-quality video within a strict turnaround time.',
+      idea: 'Utilizing streamlined workflows and custom templates without sacrificing quality.',
+      gridClass: 'col-span-6'
+    },
     // --- SMARTCAST MEDIA ---
     { 
       src: '10v1.mp4', 
@@ -211,35 +231,16 @@
       deliverables: ['Brand Film', 'Motion Design', 'Editing'],
       challenge: 'The agency needed a dynamic way to present their portfolio to high-end clients without losing their core identity.',
       idea: 'We crafted a fast-paced, visually striking reel that flows seamlessly from one project to the next.',
-      gridClass: 'col-span-7'
-    },
-    { 
-      src: 'standart.mp4', 
-      title: 'Marketing agency', 
-      subtitle: 'Social Media Reel',
-      summary: 'An example of our standard package delivering high-quality results efficiently.',
-      deliverables: ['Social Video', 'Editing', 'Captioning'],
-      challenge: 'Producing a high-quality video within a strict turnaround time.',
-      idea: 'Utilizing streamlined workflows and custom templates without sacrificing quality.',
-      gridClass: 'col-span-5'
+      gridClass: 'col-span-12'
     },
     // --- ROW 4 (REELS) ---
-    { 
-      src: '16.mp4', 
-      title: 'Impervir Agency', 
-      subtitle: 'Expert Reels Motion',
-      summary: 'Dynamic social media reel with motion graphics and viral pacing.',
-      deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-3',
-      isVertical: true
-    },
     { 
       src: 'un1.mp4', 
       title: 'Flour Mill', 
       subtitle: 'Motion reels',
       summary: 'High-quality motion video tailored for social media engagement.',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-3',
+      gridClass: 'col-span-4',
       isVertical: true
     },
     { 
@@ -248,7 +249,7 @@
       subtitle: 'Motion reels',
       summary: 'High-quality motion video tailored for social media engagement.',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-3',
+      gridClass: 'col-span-4',
       isVertical: true
     },
     { 
@@ -257,7 +258,7 @@
       subtitle: 'Motion reels',
       summary: 'High-quality motion video tailored for social media engagement.',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-3',
+      gridClass: 'col-span-4',
       isVertical: true
     },
     // --- SFAD COMMERCIAL ---

@@ -93,8 +93,10 @@
         .brands-list > span:nth-child(3n) {
           border-right: none;
         }
-        .brands-list > span:nth-last-child(-n+3) {
-          border-bottom: none;
+        .brands-list > span.brand-item-full {
+          grid-column: 1 / -1;
+          border-right: none !important;
+          border-bottom: none !important;
         }
         .brands-list > span:hover {
           background: rgba(0, 0, 0, 0.015);
@@ -113,27 +115,28 @@
         }
 
         /* Desktop Optical Sizing: Every logo feels balanced and uniform */
-        .brand-logo-honor       { height: 26px; max-width: 155px; }
-        .brand-logo-pepsi       { height: 40px; max-width: 140px; }
-        .brand-logo-lipton      { height: 54px; max-width: 60px; }
-        .brand-logo-cheers      { height: 46px; max-width: 85px; }
-        .brand-logo-sfad        { height: 34px; max-width: 135px; }
-        .brand-logo-605         { height: 40px; max-width: 80px; }
-        .brand-logo-bashkent    { height: 20px; max-width: 185px; }
-        .brand-logo-millatumidi { height: 42px; max-width: 95px; }
+        .brand-logo-honor       { height: 24px; max-width: 135px; }
+        .brand-logo-pepsi       { height: 38px; max-width: 130px; }
+        .brand-logo-lipton      { height: 60px; max-width: 65px; }
+        .brand-logo-cheers      { height: 48px; max-width: 90px; }
+        .brand-logo-sfad        { height: 32px; max-width: 125px; }
+        .brand-logo-605         { height: 42px; max-width: 75px; }
+        .brand-logo-bashkent    { height: 18px; max-width: 165px; }
+        .brand-logo-millatumidi { height: 50px; max-width: 110px; }
         .brand-logo-tafu        { height: 34px; max-width: 145px; }
-        .brand-logo-mdis        { height: 28px; max-width: 170px; }
-        .brand-logo-cambridge   { height: 30px; max-width: 155px; }
-        .brand-logo-ipoteka     { height: 34px; max-width: 155px; }
-        .brand-logo-asaka       { height: 48px; max-width: 70px; }
-        .brand-logo-aab         { height: 36px; max-width: 145px; }
-        .brand-logo-ofb         { height: 28px; max-width: 200px; }
-        .brand-logo-artel       { height: 36px; max-width: 115px; }
-        .brand-logo-vero        { height: 38px; max-width: 120px; }
-        .brand-logo-nolte       { height: 38px; max-width: 105px; }
-        .brand-logo-brinkhaus   { height: 48px; max-width: 58px; }
-        .brand-logo-dream       { height: 50px; max-width: 56px; }
-        .brand-logo-spm         { height: 40px; max-width: 105px; }
+        .brand-logo-mdis        { height: 28px; max-width: 160px; }
+        .brand-logo-cambridge   { height: 44px; max-width: 165px; }
+        .brand-logo-ipoteka     { height: 32px; max-width: 150px; }
+        .brand-logo-asaka       { height: 54px; max-width: 75px; }
+        .brand-logo-aab         { height: 34px; max-width: 140px; }
+        .brand-logo-ofb         { height: 23px; max-width: 180px; }
+        .brand-logo-artel       { height: 40px; max-width: 120px; }
+        .brand-logo-vero        { height: 38px; max-width: 125px; }
+        .brand-logo-nolte       { height: 38px; max-width: 110px; }
+        .brand-logo-brinkhaus   { height: 58px; max-width: 68px; }
+        .brand-logo-dream       { height: 58px; max-width: 66px; }
+        .brand-logo-spm         { height: 44px; max-width: 110px; }
+        .brand-logo-zeekr       { height: 28px; max-width: 140px; }
 
         /* Mobile Pill Chips: Always original vibrant colors on clean white card */
         .brand-chip {
@@ -149,25 +152,26 @@
         }
         .brand-chip .brand-logo-honor       { height: 16px; max-width: 75px; }
         .brand-chip .brand-logo-pepsi       { height: 22px; max-width: 70px; }
-        .brand-chip .brand-logo-lipton      { height: 28px; max-width: 30px; }
+        .brand-chip .brand-logo-lipton      { height: 32px; max-width: 32px; }
         .brand-chip .brand-logo-cheers      { height: 24px; max-width: 48px; }
         .brand-chip .brand-logo-sfad        { height: 18px; max-width: 70px; }
         .brand-chip .brand-logo-605         { height: 20px; max-width: 42px; }
         .brand-chip .brand-logo-bashkent    { height: 13px; max-width: 90px; }
-        .brand-chip .brand-logo-millatumidi { height: 22px; max-width: 50px; }
+        .brand-chip .brand-logo-millatumidi { height: 26px; max-width: 55px; }
         .brand-chip .brand-logo-tafu        { height: 18px; max-width: 75px; }
         .brand-chip .brand-logo-mdis        { height: 15px; max-width: 80px; }
-        .brand-chip .brand-logo-cambridge   { height: 18px; max-width: 75px; }
+        .brand-chip .brand-logo-cambridge   { height: 24px; max-width: 85px; }
         .brand-chip .brand-logo-ipoteka     { height: 18px; max-width: 75px; }
-        .brand-chip .brand-logo-asaka       { height: 26px; max-width: 36px; }
+        .brand-chip .brand-logo-asaka       { height: 28px; max-width: 40px; }
         .brand-chip .brand-logo-aab         { height: 18px; max-width: 72px; }
-        .brand-chip .brand-logo-ofb         { height: 16px; max-width: 90px; }
-        .brand-chip .brand-logo-artel       { height: 18px; max-width: 60px; }
+        .brand-chip .brand-logo-ofb         { height: 15px; max-width: 90px; }
+        .brand-chip .brand-logo-artel       { height: 20px; max-width: 60px; }
         .brand-chip .brand-logo-vero        { height: 20px; max-width: 60px; }
         .brand-chip .brand-logo-nolte       { height: 20px; max-width: 55px; }
-        .brand-chip .brand-logo-brinkhaus   { height: 25px; max-width: 32px; }
-        .brand-chip .brand-logo-dream       { height: 26px; max-width: 30px; }
-        .brand-chip .brand-logo-spm         { height: 21px; max-width: 55px; }
+        .brand-chip .brand-logo-brinkhaus   { height: 30px; max-width: 35px; }
+        .brand-chip .brand-logo-dream       { height: 30px; max-width: 34px; }
+        .brand-chip .brand-logo-spm         { height: 23px; max-width: 55px; }
+        .brand-chip .brand-logo-zeekr       { height: 17px; max-width: 75px; }
       </style>
       <div class="brands-list brands-desktop">
         <span><img src="logos/honor.svg" alt="HONOR UZBEKISTAN" class="brands-logo brand-logo-honor" onerror="this.outerHTML='HONOR UZBEKISTAN'"></span>
@@ -191,6 +195,7 @@
         <span><img src="logos/brinkhaus.png" alt="BRINKHAUS" class="brands-logo brand-logo-brinkhaus" onerror="this.outerHTML='brinkhaus'"></span>
         <span><img src="logos/dreamresidence.png" alt="DREAM RESIDENCE" class="brands-logo brand-logo-dream" onerror="this.outerHTML='DREAM RESIDENCE'"></span>
         <span><img src="logos/spmschool.png" alt="SPM SCHOOL" class="brands-logo brand-logo-spm" onerror="this.outerHTML='SPM SCHOOL'"></span>
+        <span class="brand-item-full"><img src="logos/zeekr.svg" alt="ZEEKR" class="brands-logo brand-logo-zeekr" onerror="this.outerHTML='ZEEKR'"></span>
       </div>
 
       <!-- Mobile 4-Row Animated Marquee (Hidden on Desktop) -->
@@ -218,6 +223,7 @@
         <!-- Row 2 -->
         <div class="brands-mobile-track row-2">
           <div class="brands-mobile-content">
+            <span class="brand-chip"><img src="logos/zeekr.svg" alt="ZEEKR" class="brands-logo brand-logo-zeekr" onerror="this.outerHTML='ZEEKR'"></span>
             <span class="brand-chip"><img src="logos/605agency.svg" alt="605 AGENCY" class="brands-logo brand-logo-605" onerror="this.outerHTML='605 AGENCY'"></span>
             <span class="brand-chip"><img src="logos/bashkent.svg" alt="BASHKENT" class="brands-logo brand-logo-bashkent" onerror="this.outerHTML='BASHKENT'"></span>
             <span class="brand-chip"><img src="logos/millatumidi.png" alt="MILLAT UMIDI" class="brands-logo brand-logo-millatumidi" onerror="this.outerHTML='MILLAT UMIDI'"></span>
@@ -225,6 +231,7 @@
             <span class="brand-chip"><img src="logos/mdis.png" alt="MDIS" class="brands-logo brand-logo-mdis" onerror="this.outerHTML='MDIS'"></span>
           </div>
           <div class="brands-mobile-content" aria-hidden="true">
+            <span class="brand-chip"><img src="logos/zeekr.svg" alt="ZEEKR" class="brands-logo brand-logo-zeekr" onerror="this.outerHTML='ZEEKR'"></span>
             <span class="brand-chip"><img src="logos/605agency.svg" alt="605 AGENCY" class="brands-logo brand-logo-605" onerror="this.outerHTML='605 AGENCY'"></span>
             <span class="brand-chip"><img src="logos/bashkent.svg" alt="BASHKENT" class="brands-logo brand-logo-bashkent" onerror="this.outerHTML='BASHKENT'"></span>
             <span class="brand-chip"><img src="logos/millatumidi.png" alt="MILLAT UMIDI" class="brands-logo brand-logo-millatumidi" onerror="this.outerHTML='MILLAT UMIDI'"></span>
