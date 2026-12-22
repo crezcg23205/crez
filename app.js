@@ -97,14 +97,32 @@
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
       gridClass: 'col-span-12'
     },
-    // --- ROW 1 (FEATURED NEW ADDITIONS) ---
+    // --- ROW 1 (FEATURED NEW ADDITIONS: 16, 25, 26 SIDE BY SIDE) ---
     { 
       src: '16.mp4', 
       title: 'Impervir Agency', 
       subtitle: 'Expert Reels Motion',
       summary: 'Dynamic social media reel with custom motion graphics, sound design, and viral pacing.',
       deliverables: ['Motion', 'SFX', 'Hashtags'],
-      gridClass: 'col-span-6',
+      gridClass: 'col-span-4',
+      isVertical: true
+    },
+    { 
+      src: '25.mp4', 
+      title: 'Motion Reel', 
+      subtitle: 'Expert Reels Motion',
+      summary: 'Dynamic social media reel with custom motion graphics and viral pacing.',
+      deliverables: ['Motion', 'SFX', 'Typography'],
+      gridClass: 'col-span-4',
+      isVertical: true
+    },
+    { 
+      src: '26.mp4', 
+      title: 'Motion Reel', 
+      subtitle: 'Expert Reels Motion',
+      summary: 'Dynamic social media reel with custom motion graphics and viral pacing.',
+      deliverables: ['Motion', 'SFX', 'Typography'],
+      gridClass: 'col-span-4',
       isVertical: true
     },
     { 
@@ -115,7 +133,7 @@
       deliverables: ['Social Video', 'Editing', 'Captioning'],
       challenge: 'Producing a high-quality video within a strict turnaround time.',
       idea: 'Utilizing streamlined workflows and custom templates without sacrificing quality.',
-      gridClass: 'col-span-6'
+      gridClass: 'col-span-12'
     },
     // --- SMARTCAST MEDIA ---
     { 
