@@ -3140,3 +3140,15 @@ body {
     margin-top: 6px;
   }
 }
+
+/* Prevent vertical video cropping on mobile */
+@media (max-width: 768px) {
+  .bento5-card--mid {
+    max-width: 240px;
+    height: auto !important;
+    aspect-ratio: 9 / 16;
+  }
+  .bento5-card video {
+    transform: none !important;
+  }
+}
