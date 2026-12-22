@@ -3152,3 +3152,10 @@ body {
     transform: none !important;
   }
 }
+
+@media (max-width: 768px) {
+  .bento5-card--mid {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
