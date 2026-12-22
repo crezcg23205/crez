@@ -81,24 +81,21 @@
       title: 'Motion Reel', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-4',
-      isVertical: true
+      gridClass: 'col-span-4'
     },
     { 
       src: '21.mp4', 
       title: 'Motion Reel', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-4',
-      isVertical: true
+      gridClass: 'col-span-4'
     },
     { 
       src: '18.mp4', 
       title: 'Motion Reel', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
-      gridClass: 'col-span-4',
-      isVertical: true
+      gridClass: 'col-span-4'
     },
     // --- ROW 1 (FEATURED NEW ADDITIONS) ---
     { 
