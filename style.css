@@ -3171,3 +3171,12 @@ body {
   padding: 18px 34px !important;
   font-size: 16px !important;
 }
+
+/* Keep nav pill group centered on desktop */
+@media (min-width: 769px) {
+  .nav--redesign .nav-pill-group {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
