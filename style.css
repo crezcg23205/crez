@@ -3064,3 +3064,38 @@ body {
   box-shadow: 0 16px 40px rgba(255, 107, 43, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important;
   color: #ffffff !important;
 }
+
+/* ==========================================
+   WIDE DESKTOP SCALING & FULL-WIDTH FIX
+   ========================================== */
+@media (min-width: 1200px) {
+  .hero-center-content--inline {
+    max-width: 1200px !important;
+  }
+  .hero-inline-display {
+    font-size: clamp(64px, 6.4vw, 108px) !important;
+  }
+  .brands {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  .brands-inner {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .bento5-grid {
+    max-width: 1480px !important;
+    width: 100% !important;
+    gap: 18px !important;
+  }
+  .bento5-card--full { height: 540px !important; }
+  .bento5-card--tall { height: 360px !important; }
+  .bento5-card--short { height: 162px !important; }
+  .bento5-card--mid { height: 390px !important; }
+  .together-wrapper {
+    max-width: 1280px !important;
+  }
+  .together-heading {
+    font-size: clamp(68px, 7.6vw, 124px) !important;
+  }
+}
