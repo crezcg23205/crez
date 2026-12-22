@@ -3099,3 +3099,14 @@ body {
     font-size: clamp(68px, 7.6vw, 124px) !important;
   }
 }
+
+/* Keep brands inside side-lines & ensure seamless infinite marquee on wide screens */
+.brands {
+  padding-left: var(--side-pad) !important;
+  padding-right: var(--side-pad) !important;
+}
+
+.brands-mobile .brands-mobile-content {
+  min-width: 100% !important;
+  justify-content: space-around;
+}
