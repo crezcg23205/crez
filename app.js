@@ -75,6 +75,21 @@
 
   // Full detailed playlist with specific grid layouts
   const projects = [
+    // --- NEW REELS (29, 30) ---
+    { 
+      src: '29.mp4', 
+      title: 'Motion Reel', 
+      subtitle: 'dynamic edit',
+      deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
+      gridClass: 'col-span-6'
+    },
+    { 
+      src: '30.mp4', 
+      title: 'Motion Reel', 
+      subtitle: 'dynamic edit',
+      deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
+      gridClass: 'col-span-6'
+    },
     // --- NEW REELS (23, 21, 18) ---
     { 
       src: '23.mp4', 
