@@ -3251,3 +3251,24 @@ body {
 .brands-mobile .brand-chip .brand-logo-nolte-color { height: 28px; max-width: 85px; }
 
 .brands-mobile .brand-chip .brand-logo-vero-group { height: 24px; max-width: 95px; }
+
+/* Mobile symmetry fixes for Testimonials header & Let's Work Together buttons */
+@media (max-width: 768px) {
+  .testimonials-header {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    text-align: center !important;
+  }
+  .together-links {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+  .together-pill {
+    justify-content: center !important;
+    width: 100%;
+    padding: 12px 14px !important;
+  }
+}
