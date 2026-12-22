@@ -9,10 +9,10 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="apple-touch-icon" href="favicon.png"/>
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style.css?v=22"/>
 </head>
 <body>
 
@@ -23,16 +23,18 @@
   </div>
 
   <!-- ===== NAV ===== -->
-  <nav class="nav" id="nav">
-    <a href="#top" class="nav-logo">crez motion</a>
-    <div class="nav-links">
-      <a href="index.html#work" class="nav-link">Portfolio</a>
-      <a href="index.html#testimonials" class="nav-link">Reviews</a>
-      <a href="course-preview.html" class="nav-link">Courses</a>
-      <a href="index.html#start" class="nav-link">Start</a>
+  <nav class="nav nav--redesign" id="nav">
+    <a href="#top" class="nav-logo">crez<span class="nav-logo-dot">.</span>motion</a>
+    <div class="nav-pill-group">
+      <a href="index.html#work" class="nav-pill-link nav-pill-link--active">+ Portfolio</a>
+      <a href="index.html#testimonials" class="nav-pill-link">Reviews</a>
+      <a href="course-preview.html" class="nav-pill-link">Courses</a>
+      <a href="index.html#start" class="nav-pill-link">Start</a>
     </div>
-    <div style="display: flex; align-items: center; gap: 16px;">
-      <a href="https://t.me/crez_motion" target="_blank" class="nav-cta">Contact me<span class="arrow">↗</span></a>
+    <div class="nav-right-actions">
+      <a href="https://t.me/crez_motion" target="_blank" class="nav-cta-pill">
+        <span class="pixel-icon" aria-hidden="true">▪</span> Drop a Line
+      </a>
     </div>
     <button class="nav-burger" id="burger" aria-label="Menu">
       <span></span><span></span>
@@ -50,22 +52,56 @@
   </div>
 
   <!-- ===== HERO ===== -->
-  <section class="hero" id="top">
-    <div class="hero-left">
-      <div class="hero-label">01 &nbsp;/ &nbsp;<span>MOTION EDITS</span></div>
-      <h1 class="hero-title">
-        Exclusive<br>
-        Motion Edits<br>
-        for <em>Brands &amp; Content</em>
-      </h1>
-      <div class="hero-actions">
-        <a href="https://t.me/crez_motion" target="_blank" class="btn btn--filled">Contact me<span class="arrow"> ↗</span></a>
-        <a href="#work" class="btn btn--outlined">View Portfolio<span class="arrow"> →</span></a>
-      </div>
+  <section class="hero hero--redesign" id="top">
+    <!-- Subtle Pixel Dissolve Accents -->
+    <div class="hero-pixel-grid hero-pixel-grid--left" aria-hidden="true">
+      <span></span><span></span><span class="empty"></span>
+      <span class="empty"></span><span></span><span></span>
+      <span></span><span class="empty"></span><span class="empty"></span>
     </div>
-    <div class="hero-right">
-      <div class="hero-visual logo-visual">
-        <img src="hero-logo.png" alt="CREZ Logo">
+    <div class="hero-pixel-grid hero-pixel-grid--right" aria-hidden="true">
+      <span class="empty"></span><span></span><span></span>
+      <span></span><span></span><span class="empty"></span>
+      <span class="empty"></span><span class="empty"></span><span></span>
+    </div>
+
+    <div class="hero-center-content hero-center-content--inline">
+      <div class="hero-status-pill">
+        <span class="status-dot"></span>
+        <span>Available for work</span>
+      </div>
+
+      <h1 class="hero-inline-display">
+        <span class="hero-inline-line">
+          <span>Motion</span>
+          <span class="inline-3d-badge inline-3d-badge--switch">
+            <img src="hero-icon-switch.jpg" alt="3D Switch Icon">
+          </span>
+          <span>designer,</span>
+        </span>
+        <span class="hero-inline-line">
+          <span>CG</span>
+          <span class="inline-3d-badge inline-3d-badge--coral">
+            <img src="hero-icon-3d.jpg" alt="3D Coral Icon">
+          </span>
+          <span>generalist,</span>
+        </span>
+        <span class="hero-inline-line">
+          <span>visual</span>
+          <span class="inline-portrait-pill">
+            <img src="portrait.jpg" alt="CREZ Portrait">
+          </span>
+          <span>storyteller</span>
+        </span>
+      </h1>
+
+      <div class="hero-actions hero-actions--centered">
+        <a href="https://t.me/crez_motion" target="_blank" class="btn-pill btn-pill--dark">
+          Book a call <span class="arrow">↗</span>
+        </a>
+        <a href="#work" class="btn-pill btn-pill--glass">
+          Explore Work <span class="arrow">→</span>
+        </a>
       </div>
     </div>
   </section>
@@ -73,7 +109,7 @@
   <!-- ===== BRANDS ===== -->
   <section class="brands" id="brands">
     <div class="brands-inner reveal">
-      <p class="brands-label">TRUSTED BY:</p>
+      <h2 class="brands-label">People we’ve worked with</h2>
       <style>
         .brands-list {
           display: grid;
@@ -209,6 +245,9 @@
             <span class="brand-chip"><img src="logos/cheers.png" alt="CHEERS" class="brands-logo brand-logo-cheers" onerror="this.outerHTML='CHEERS'"></span>
             <span class="brand-chip"><img src="logos/sfad.png" alt="SFAD" class="brands-logo brand-logo-sfad" onerror="this.outerHTML='SFAD'"></span>
             <span class="brand-chip"><img src="logos/cambridge.svg" alt="CAMBRIDGE" class="brands-logo brand-logo-cambridge" onerror="this.outerHTML='CAMBRIDGE'"></span>
+            <span class="brand-chip"><img src="logos/siyob.png" alt="SIYOB" class="brands-logo brand-logo-siyob" onerror="this.outerHTML='SIYOB'"></span>
+            <span class="brand-chip"><img src="logos/sherdor.png" alt="SHERDOR" class="brands-logo brand-logo-sherdor" onerror="this.outerHTML='SHERDOR'"></span>
+            <span class="brand-chip"><img src="logos/mubaarak.png" alt="MUBAARAK" class="brands-logo brand-logo-mubaarak" onerror="this.outerHTML='MUBAARAK'"></span>
           </div>
           <div class="brands-mobile-content" aria-hidden="true">
             <span class="brand-chip"><img src="logos/honor.svg" alt="HONOR" class="brands-logo brand-logo-honor" onerror="this.outerHTML='HONOR'"></span>
@@ -217,6 +256,9 @@
             <span class="brand-chip"><img src="logos/cheers.png" alt="CHEERS" class="brands-logo brand-logo-cheers" onerror="this.outerHTML='CHEERS'"></span>
             <span class="brand-chip"><img src="logos/sfad.png" alt="SFAD" class="brands-logo brand-logo-sfad" onerror="this.outerHTML='SFAD'"></span>
             <span class="brand-chip"><img src="logos/cambridge.svg" alt="CAMBRIDGE" class="brands-logo brand-logo-cambridge" onerror="this.outerHTML='CAMBRIDGE'"></span>
+            <span class="brand-chip"><img src="logos/siyob.png" alt="SIYOB" class="brands-logo brand-logo-siyob" onerror="this.outerHTML='SIYOB'"></span>
+            <span class="brand-chip"><img src="logos/sherdor.png" alt="SHERDOR" class="brands-logo brand-logo-sherdor" onerror="this.outerHTML='SHERDOR'"></span>
+            <span class="brand-chip"><img src="logos/mubaarak.png" alt="MUBAARAK" class="brands-logo brand-logo-mubaarak" onerror="this.outerHTML='MUBAARAK'"></span>
           </div>
         </div>
 
@@ -229,6 +271,9 @@
             <span class="brand-chip"><img src="logos/millatumidi.png" alt="MILLAT UMIDI" class="brands-logo brand-logo-millatumidi" onerror="this.outerHTML='MILLAT UMIDI'"></span>
             <span class="brand-chip"><img src="logos/tafu.svg" alt="TAFU" class="brands-logo brand-logo-tafu" onerror="this.outerHTML='TAFU'"></span>
             <span class="brand-chip"><img src="logos/mdis.png" alt="MDIS" class="brands-logo brand-logo-mdis" onerror="this.outerHTML='MDIS'"></span>
+            <span class="brand-chip"><img src="logos/tfw.png" alt="TAJIKISTAN FASHION WEEK" class="brands-logo brand-logo-tfw" onerror="this.outerHTML='TFW'"></span>
+            <span class="brand-chip"><img src="logos/bashkentdev.png" alt="BASHKENT DEVELOPMENT" class="brands-logo brand-logo-bashkentdev" onerror="this.outerHTML='BASHKENT DEV'"></span>
+            <span class="brand-chip"><img src="logos/darvoza.png" alt="DARVOZA" class="brands-logo brand-logo-darvoza" onerror="this.outerHTML='DARVOZA'"></span>
           </div>
           <div class="brands-mobile-content" aria-hidden="true">
             <span class="brand-chip"><img src="logos/zeekr.svg" alt="ZEEKR" class="brands-logo brand-logo-zeekr" onerror="this.outerHTML='ZEEKR'"></span>
@@ -237,6 +282,9 @@
             <span class="brand-chip"><img src="logos/millatumidi.png" alt="MILLAT UMIDI" class="brands-logo brand-logo-millatumidi" onerror="this.outerHTML='MILLAT UMIDI'"></span>
             <span class="brand-chip"><img src="logos/tafu.svg" alt="TAFU" class="brands-logo brand-logo-tafu" onerror="this.outerHTML='TAFU'"></span>
             <span class="brand-chip"><img src="logos/mdis.png" alt="MDIS" class="brands-logo brand-logo-mdis" onerror="this.outerHTML='MDIS'"></span>
+            <span class="brand-chip"><img src="logos/tfw.png" alt="TAJIKISTAN FASHION WEEK" class="brands-logo brand-logo-tfw" onerror="this.outerHTML='TFW'"></span>
+            <span class="brand-chip"><img src="logos/bashkentdev.png" alt="BASHKENT DEVELOPMENT" class="brands-logo brand-logo-bashkentdev" onerror="this.outerHTML='BASHKENT DEV'"></span>
+            <span class="brand-chip"><img src="logos/darvoza.png" alt="DARVOZA" class="brands-logo brand-logo-darvoza" onerror="this.outerHTML='DARVOZA'"></span>
           </div>
         </div>
 
@@ -279,27 +327,56 @@
     </div>
   </section>
 
-  <!-- ===== FEATURED WORK ===== -->
-  <section class="work" id="work">
-    <div class="work-header reveal">
-      <div class="section-label-row" style="margin-bottom: 24px;">
-        <span class="section-num">02</span>
-        <span class="section-slash"> / </span>
-        <span class="section-name">PORTFOLIO</span>
+  <!-- ===== FEATURED WORK (5-COLUMN BENTO VIDEO GRID — TRENDZONE STYLE) ===== -->
+  <section class="work work--bento5" id="work">
+    <div class="work-deck-header reveal">
+      <h2 class="work-title-deck">Portfolio</h2>
+    </div>
+
+    <div class="bento5-grid reveal">
+      <!-- Column 1 -->
+      <div class="bento5-col">
+        <a href="portfolio.html" class="bento5-card bento5-card--tall">
+          <video src="16.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+        <a href="portfolio.html" class="bento5-card bento5-card--short">
+          <video src="10v1.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
       </div>
-      <h2 class="work-title">Featured <em>Work</em></h2>
-    </div>
 
-    <!-- Single Showcase Video -->
-    <div class="featured-video-wrapper reveal">
-      <video id="featuredWorkVideo" src="PORTFOLIO_WEB.mp4" autoplay loop muted playsinline preload="auto" disablePictureInPicture controlsList="nodownload noplaybackrate" oncontextmenu="return false;"></video>
-    </div>
+      <!-- Column 2 -->
+      <div class="bento5-col">
+        <a href="portfolio.html" class="bento5-card bento5-card--full">
+          <video src="un1.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+      </div>
 
-    <div class="portfolio-action-row reveal">
-      <a href="portfolio.html" class="btn btn--portfolio-all" aria-label="View Full Portfolio">
-        <span>Full Portfolio</span>
-        <span class="arrow">→</span>
-      </a>
+      <!-- Column 3 (Center) -->
+      <div class="bento5-col bento5-col--center">
+        <a href="portfolio.html" class="bento5-card bento5-card--mid">
+          <video src="un2.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+        <a href="portfolio.html" class="bento5-cta">
+          Explore Portfolio <span>↗</span>
+        </a>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="bento5-col">
+        <a href="portfolio.html" class="bento5-card bento5-card--full">
+          <video src="un3.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+      </div>
+
+      <!-- Column 5 -->
+      <div class="bento5-col">
+        <a href="portfolio.html" class="bento5-card bento5-card--tall">
+          <video src="5v2.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+        <a href="portfolio.html" class="bento5-card bento5-card--short">
+          <video src="17.mp4" autoplay loop muted playsinline preload="metadata"></video>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -426,43 +503,38 @@
     </div>
   </section>
 
-  <!-- ===== START / FORM ===== -->
-  <section class="start" id="start">
-    <div class="start-inner">
-      <div class="start-left reveal">
-        <div class="section-label-row" style="margin-bottom:24px;">
-          <span class="section-num">05</span>
-          <span class="section-slash"> / </span>
-          <span class="section-name">CONTACT</span>
-        </div>
-        <h2 class="start-title">Start a <em>project</em></h2>
-        <div class="start-services">
-          <span>Motion Films</span>
-          <span class="dot">●</span>
-          <span>Brands</span>
-          <span class="dot">●</span>
-          <span>Content</span>
-        </div>
-      </div>
-      <div class="start-right reveal">
-        <div class="contact-links">
-          <a href="https://t.me/crez_motion" target="_blank" class="social-link">
-            <span class="social-name">Telegram</span>
-            <span class="arrow">↗</span>
-          </a>
-          <a href="https://www.instagram.com/crez_motion/" target="_blank" class="social-link">
-            <span class="social-name">Instagram</span>
-            <span class="arrow">↗</span>
-          </a>
-          <a href="https://wa.me/qr/NJPTC247ZHSAJ1" target="_blank" class="social-link">
-            <span class="social-name">WhatsApp</span>
-            <span class="arrow">↗</span>
-          </a>
-          <a href="mailto:salyamovcrez@gmail.com" class="social-link">
-            <span class="social-name">Email</span>
-            <span class="arrow">↗</span>
-          </a>
-        </div>
+  <!-- ===== START / LET'S WORK TOGETHER ===== -->
+  <section class="start start--together" id="start">
+    <div class="together-wrapper reveal">
+      <h2 class="together-heading">
+        <span class="together-line">
+          <span>Let’s</span>
+          <span class="together-mail-wrap">
+            <span class="together-badge together-badge--you">You</span>
+            <span class="together-mail-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8l7 6 7-6"/></svg>
+            </span>
+            <span class="together-badge together-badge--crez">CREZ Motion</span>
+          </span>
+          <span>Work</span>
+        </span>
+        <span class="together-line together-line--bottom">
+          <span>Together</span>
+          <span class="together-note">
+            <span>Don’t hesitate to<br>drop us a line</span>
+            <svg class="together-arrow" viewBox="0 0 80 34" fill="none">
+              <path d="M76 6C56 26 42 4 16 24" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M24 26L14 25L18 16" stroke="#facc15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </span>
+      </h2>
+
+      <div class="together-links">
+        <a href="https://t.me/crez_motion" target="_blank" class="together-pill">Telegram <span>↗</span></a>
+        <a href="https://www.instagram.com/crez_motion/" target="_blank" class="together-pill">Instagram <span>↗</span></a>
+        <a href="https://wa.me/qr/NJPTC247ZHSAJ1" target="_blank" class="together-pill">WhatsApp <span>↗</span></a>
+        <a href="mailto:salyamovcrez@gmail.com" class="together-pill">Email <span>↗</span></a>
       </div>
     </div>
   </section>
