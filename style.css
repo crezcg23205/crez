@@ -3117,3 +3117,17 @@ body {
   justify-content: flex-start !important;
   gap: 14px !important;
 }
+
+/* 9-Column Wide Bento Grid (2 extra outer columns on each side) */
+@media (min-width: 1200px) {
+  .bento5-grid {
+    grid-template-columns: 0.7fr 0.95fr 1fr 1fr 1.05fr 1fr 1fr 0.95fr 0.7fr !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .bento5-col--outer {
+    display: none !important;
+  }
+}
