@@ -78,14 +78,14 @@
     // --- NEW REELS (29, 30) ---
     { 
       src: '29.mp4', 
-      title: 'Motion Reel', 
+      title: 'Piooner', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
       gridClass: 'col-span-6'
     },
     { 
       src: '30.mp4', 
-      title: 'Motion Reel', 
+      title: 'Piooner', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
       gridClass: 'col-span-6'
@@ -93,14 +93,14 @@
     // --- NEW REELS (23, 21, 18) ---
     { 
       src: '23.mp4', 
-      title: 'Motion Reel', 
+      title: 'SFAD', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
       gridClass: 'col-span-6'
     },
     { 
       src: '21.mp4', 
-      title: 'Motion Reel', 
+      title: 'SFAD', 
       subtitle: 'dynamic edit',
       deliverables: ['Motion Graphics', 'Typography', 'Sound Design'],
       gridClass: 'col-span-6'
