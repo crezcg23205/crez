@@ -3215,3 +3215,24 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+/* Remove blur & scale up stats numbers like reference */
+.odometer-strip.is-rolling {
+  filter: none !important;
+}
+
+.stat-number {
+  font-family: 'Space Grotesk', sans-serif !important;
+  font-size: clamp(64px, 7.5vw, 118px) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.04em !important;
+}
+
+.stat-item:last-child .stat-number {
+  color: #ff5a1f !important;
+}
+
+.stat-text {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
