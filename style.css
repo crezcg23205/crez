@@ -3236,3 +3236,8 @@ body {
   font-size: 13px !important;
   font-weight: 600 !important;
 }
+
+/* Show 3 rows of scrolling logos on PC/notebook */
+.brands-mobile .brands-mobile-track.row-3 {
+  display: flex !important;
+}
