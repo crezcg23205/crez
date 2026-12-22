@@ -710,3 +710,64 @@
   // (Theme Toggle Removed)
 
 })();
+
+
+// ---------- Stats Odometer Clock Roll with Motion Blur ----------
+(function initStatsOdometer() {
+  const statsSection = document.getElementById('stats');
+  if (!statsSection) return;
+  const statNumbers = statsSection.querySelectorAll('.stat-number');
+  if (!statNumbers.length) return;
+
+  let animated = false;
+  const strips = [];
+
+  statNumbers.forEach((el) => {
+    const plusSpan = el.querySelector('span');
+    const plusHtml = plusSpan ? plusSpan.outerHTML : '';
+    const rawText = el.textContent.replace('+', '').trim();
+    el.innerHTML = '';
+
+    rawText.split('').forEach((ch, idx) => {
+      const target = parseInt(ch, 10);
+      if (isNaN(target)) {
+        el.insertAdjacentHTML('beforeend', ch);
+        return;
+      }
+      const wrap = document.createElement('span');
+      wrap.className = 'odometer-digit-wrap';
+      const strip = document.createElement('span');
+      strip.className = 'odometer-strip';
+      for (let d = 0; d <= 9; d++) {
+        const s = document.createElement('span');
+        s.textContent = d;
+        strip.appendChild(s);
+      }
+      wrap.appendChild(strip);
+      el.appendChild(wrap);
+      strips.push({ strip, target, delay: idx * 120 });
+    });
+
+    if (plusHtml) el.insertAdjacentHTML('beforeend', plusHtml);
+  });
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting && !animated) {
+        animated = true;
+        strips.forEach(({ strip, target, delay }) => {
+          setTimeout(() => {
+            strip.classList.add('is-rolling');
+            strip.style.transform = `translateY(-${target}em)`;
+            setTimeout(() => {
+              strip.classList.remove('is-rolling');
+            }, 950);
+          }, delay);
+        });
+        io.disconnect();
+      }
+    });
+  }, { threshold: 0.25 });
+
+  io.observe(statsSection);
+})();

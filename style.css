@@ -3180,3 +3180,38 @@ body {
     transform: translateX(-50%);
   }
 }
+
+/* Odometer Clock Roll Animation with Motion Blur for Stats */
+.stat-number {
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.odometer-digit-wrap {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.odometer-strip {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(0);
+  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+  will-change: transform, filter;
+}
+
+.odometer-strip.is-rolling {
+  filter: blur(2.2px);
+}
+
+.odometer-strip span {
+  height: 1em;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
