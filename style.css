@@ -3272,3 +3272,20 @@ body {
     padding: 12px 14px !important;
   }
 }
+
+/* Show You & CREZ Motion badges on mobile too */
+@media (max-width: 768px) {
+  .together-badge {
+    display: inline-block !important;
+    font-size: 9px !important;
+    padding: 3px 8px !important;
+  }
+  .together-badge--you {
+    top: -12px !important;
+    left: -16px !important;
+  }
+  .together-badge--crez {
+    bottom: -12px !important;
+    right: -24px !important;
+  }
+}
